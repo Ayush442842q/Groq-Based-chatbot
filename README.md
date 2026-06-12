@@ -1,4 +1,4 @@
-# GROQchat
+# GROQchat------
 
 A minimal, single-file chat UI for the [Groq API](https://console.groq.com). No build step, no dependencies — just open in a browser.
 
